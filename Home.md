@@ -19,3 +19,5 @@ Welcome to the LauNuts wiki!
 * OGC GeoSPARQL - A Geographic Query Language for RDF Data  
   http://schemas.opengis.net/geosparql/1.0/geosparql_vocab_all.rdf  
   http://www.opengis.net/doc/IS/geosparql/1.0
+* Basic Geo (WGS84 lat/long) Vocabulary  
+  http://www.w3.org/2003/01/geo/
