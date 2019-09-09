@@ -10,4 +10,9 @@ Welcome to the LauNuts wiki!
 ## Tools
 
 * Ontology editor  
-  https://webprotege.stanford.edu/
+  https://protege.stanford.edu/
+
+## Ontologies
+
+* SKOS  
+  https://www.w3.org/2009/08/skos-reference/skos.html
