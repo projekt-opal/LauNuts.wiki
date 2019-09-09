@@ -16,3 +16,6 @@ Welcome to the LauNuts wiki!
 
 * SKOS  
   https://www.w3.org/2009/08/skos-reference/skos.html
+* OGC GeoSPARQL - A Geographic Query Language for RDF Data  
+  http://schemas.opengis.net/geosparql/1.0/geosparql_vocab_all.rdf  
+  http://www.opengis.net/doc/IS/geosparql/1.0
