@@ -3,15 +3,17 @@
 
 ## Example URIs
 
-City
+Cities
 
-* http://dbpedia.org/page/D%C3%BCsseldorf
+* http://dbpedia.org/resource/Berlin
 * http://dbpedia.org/resource/D%C3%BCsseldorf
+* http://dbpedia.org/resource/Paderborn
 
-State
+States / countries
 
 * http://dbpedia.org/resource/North_Rhine-Westphalia
-* http://dbpedia.org/resource/North_Rhine-Westphalia
+* http://dbpedia.org/class/yago/WikicatStatesOfGermany
+* http://dbpedia.org/resource/Germany
 
 State/ontology
 
