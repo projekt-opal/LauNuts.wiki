@@ -1,4 +1,5 @@
-* http://dbpedia.org/sparql 
+* http://dbpedia.org/sparql
+* https://wiki.dbpedia.org/public-sparql-endpoint
 
 ## Example URIs
 
