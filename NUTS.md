@@ -1,3 +1,5 @@
+# NUTS
+
 * https://ec.europa.eu/eurostat/web/nuts/background
 
 ## Wikipedia
@@ -11,6 +13,11 @@
 * http://data.europa.eu/euodp/en/linked-data (SPARQL endpoint query editor, ontology)
 * http://data.europa.eu/euodp/en/data/dataset/ESTAT-NUTS-classification/resource/fbcdf6e2-f2f8-45d3-81c2-3bc6ab1ba6fb (NUTS RDF)
 * http://data.europa.eu/euodp/en/data/dataset/ESTAT-NUTS-classification (several formats)
+
+### GeoData
+
+* https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data
+* https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts
 
 # LAU
 
