@@ -21,3 +21,8 @@ Welcome to the LauNuts wiki!
   http://www.opengis.net/doc/IS/geosparql/1.0
 * Basic Geo (WGS84 lat/long) Vocabulary  
   http://www.w3.org/2003/01/geo/
+
+## Web
+
+* Geospatial Semantic Web (GeoSemWeb) Wiki  
+  https://www.w3.org/community/geosemweb/wiki/Main_Page
