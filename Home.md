@@ -26,3 +26,8 @@ Welcome to the LauNuts wiki!
 
 * Geospatial Semantic Web (GeoSemWeb) Wiki  
   https://www.w3.org/community/geosemweb/wiki/Main_Page
+
+## Other approaches
+
+* Amtlicher Regionalschlüssel (ARS)  
+  https://www.dcat-ap.de/def/politicalGeocoding/regionalKey/
